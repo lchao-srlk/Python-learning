@@ -134,3 +134,23 @@ print(n)
 # input(prompt)
 name = input("please input your name: ")
 print(name)
+
+# 转义字符
+# \t 制表符，通常表示四个空格，也称缩进
+print("hello\tworld")
+
+# \n 换行符
+# \r 回车，表示将当前位置移到本行开头
+print("hello\rworld")   # 输出中只能看到 world
+print("hellooo\rworld") # 输出中在 world 后会有 oo
+
+# \\ 反斜杠符号
+print("hello\world")
+print("hello\\world")
+# 以上两种输出是一样的
+print("hello\torld")
+print("hello\\torld")
+
+# 取消转义
+# python r 原生字符串取消引号内部转义
+print(r'lch\t18\\')
