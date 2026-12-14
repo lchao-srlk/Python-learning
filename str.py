@@ -79,3 +79,55 @@ print(name[-1:-5])
 print(name[-1::-1])
 print(name[-1:-5:])       # 如果不写步长，默认为 1，从左往右切，对于此语句，切取方向与开始到结尾方向不一致，切取结果为空
 print(name[0:-2:2])
+
+# 查找
+# find(子字符串, 开始位置下标, 结束位置下标)    # 同样左闭右开
+# 返回子字符串在母字符串中开始位置的下标，未找到则返回 -1
+# 开始和结束位置下标可以省略，表示在整个字符串中查找
+name = 'helloworld'
+print(name.find("hello"))
+print(name.find('l'))
+print(name.find('a'))
+print(name.find('l',3))
+
+# index 其余与 find 相同，只是找不到时报错，而非返回 -1
+
+# count 返回某个子字符串在母字符串中出现的次数，没有则返回 0
+
+# 判断
+# startswith 是否以某个子字符串开头，返回 True/False
+print(name.startswith('hel'))
+print(name.startswith('ello', 1, -1))
+print(name.startswith('hallo'))
+
+# endswith
+
+# isupper() 检测字符串中是否所有字符均为大写
+print('SEU'.isupper())
+print('SEU'.islower())
+
+# 修改
+# replace() 替换
+# str_name.replace(旧内容, 新内容, 替换次数)
+# 替换次数可以省略，默认全部替换
+name = 'helloworld'
+str1 = name.replace('e', 'a')      # 不会修改 name
+print(name)
+str2 = name.replace('l', 's', 2)
+print(name)
+print(str1)
+print(str2)
+
+# split() 从指定字符位置切分字符串，指定字符在输出中会被删除，以列表形式返回分割出的字符串
+# 若母字符串中不包含指定的分割字符，则不分割
+print(name.split('o'))
+print(name)
+print(name.split('o', 1))       # 指定只分割一次
+
+# capitalize() 第一个字符大写，只第一个字符大写，原来要是有其他大写也都会变成小写
+print(name.capitalize())
+st = "hellOWorLd"
+print(st.capitalize())
+
+# lower() 大写字母转小写
+# upper() 小写字母转大写
